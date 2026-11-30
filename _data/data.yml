@@ -9,13 +9,13 @@ sidebar:
 
   # Profile information
   name: Ernesto Campos
-  tagline: Adjunct professor at the Monterrey Institute of Technology
+  tagline: Quantum Algorithms Engineer at Qmill; Adjunct professor at the Monterrey Institute of Technology
   avatar: profile.jpg #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
 
   # Contact info
-  address: Av. Heroico Colegio Militar 4700, 31300, Chihuahua, Mexico
-  email: e.campos@tec.mx
+  address: Keilaranta 12 D, 02150 Espoo, Finland
+  email: ernesto.campos (at) qmill.com
 
   # Sidebar links
   scholar: scholar.google.com/citations?user=X0ekpucAAAAJ&hl=en
@@ -53,7 +53,7 @@ sidebar:
 career-profile:
   title: Welcome to my research page!
   summary: |
-    I am Ernesto Campos, a researcher and adjunct professor of computer science at the Monterrey Institute of Technology (ITESM).
+    I am Ernesto Campos, a researcher at QMill and adjunct professor of computer science at the Monterrey Institute of Technology (ITESM).
     
     I study the intersection of quantum and classical machine learning, with research subjects including variational quantum algorithms,
     quantum approximate optimization, analog-digital algorithms, quantum walks, and tensor networks.
@@ -81,12 +81,12 @@ career-profile:
     dynamically constructed ansatz circuits. The central challenge now is sharper: to identify trainable 
     quantum models that cannot be efficiently dequantized, and that deliver a provable advantage on meaningful problems.
 
-collaboration:
-  title: Do you want to work with me?
-  summary: |
-    Contact me to attend our weekly meetings! We are currently working on cost landscape engineering to improve variational algorithm trainability, 
-    and ensemble quantum algorithms that combine multiple models to solve complex problems within the scale 
-    constraints of near-term devices.
+#collaboration:
+ # title: Do you want to work with me?
+ # summary: |
+ #   Contact me to attend our weekly meetings! We are currently working on cost landscape engineering to improve variational algorithm trainability, 
+ #   and ensemble quantum algorithms that combine multiple models to solve complex problems within the scale 
+ #   constraints of near-term devices.
     
 teaching:
   title: Teaching
